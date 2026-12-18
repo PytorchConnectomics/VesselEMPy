@@ -4,7 +4,7 @@
 
 The repository, Python distribution, import package and command are now named
 `VesselEMPy`. Use this exact capitalization for imports and commands on Linux.
-The repository is https://github.com/ShyuuTheLast/VesselEMPy. Configurations,
+The repository is https://github.com/PytorchConnectomics/VesselEMPy. Configurations,
 saved graphs, branch records and volume formats are unchanged by this rename.
 Version 0.3 also adds a Windows fallback for automatic worker selection. That
 source change makes older stage markers stale under the existing code-hash check;
@@ -16,7 +16,7 @@ editable installation. Commit or otherwise preserve local source edits first.
 Then update the remote and fast-forward the checkout:
 
 ```sh
-git remote set-url origin https://github.com/ShyuuTheLast/VesselEMPy.git
+git remote set-url origin https://github.com/PytorchConnectomics/VesselEMPy.git
 git pull --ff-only
 source scripts/activate.sh
 python -m pip uninstall --yes vessel2graph

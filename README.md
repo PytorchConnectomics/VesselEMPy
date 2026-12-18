@@ -242,5 +242,10 @@ redistributable examples remain tracked in the publication notes.
 
 The original figures and source lineage are recorded in [image provenance](images/README.md)
 and [project context](docs/PROJECT_CONTEXT.md). Publication preparation, including
-reproducible examples, licensing and citation metadata, is tracked in
+reproducible examples and citation metadata, is tracked in
 [the publication notes](docs/PUBLICATION.md).
+
+## License
+
+VesselEMPy code is licensed under the [GNU General Public License, version 3 only](LICENSE)
+(`GPL-3.0-only`). Third-party dependencies and research datasets retain their own terms.

@@ -1,7 +1,10 @@
 # Public source and release preparation
 
-Canonical repository: https://github.com/ShyuuTheLast/VesselEMPy.
+Canonical repository: https://github.com/PytorchConnectomics/VesselEMPy.
 The Python package and command are `VesselEMPy`; see [migration](MIGRATION.md).
+
+VesselEMPy code is distributed under [GPLv3](../LICENSE) (`GPL-3.0-only`).
+The source distribution and wheel include the license text.
 
 The earlier owner-approved transition preserved public commit
 `fbaa80e1437aaeb6b5e30d99a5ef13f6aad5c9b9` as `legacy-before-v0.2.0` and updated
@@ -28,8 +31,7 @@ original inputs and accepted results; packaging tests use synthetic data.
 
 ## Before a versioned toolbox-paper release
 
-- Resolve a project license and upstream attribution. Do not invent an author or
-  license decision from repository visibility.
+- Verify upstream attribution and retain required third-party notices.
 - Add citation metadata after authorship, title and archival identifiers are final.
 - Supply a redistributable small example and its expected outputs under clear terms.
 - Archive evaluation datasets/results separately with provenance and distribution
