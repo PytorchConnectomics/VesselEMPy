@@ -91,8 +91,7 @@ The hard-coded precomputed meshing scripts are also not portable package command
 
 ## Remaining publication work
 
-Licensing/upstream attribution, final citation metadata and redistribution terms
-for examples remain unresolved. The coordinate-anchor source/drain prototype is
-not a packaged API and was removed from the latest manuscript demonstration.
-These are separate from synchronizing the source repository; no license, release
-tag, scientific rerun or biological validation is implied by this cleanup.
+The [software license](../LICENSE) covers the VesselEMPy code. Upstream attribution,
+final citation metadata and redistribution terms for examples remain open.
+The coordinate-anchor source/drain prototype is not a packaged API and was
+removed from the latest manuscript demonstration.

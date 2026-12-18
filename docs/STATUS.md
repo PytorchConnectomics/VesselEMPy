@@ -1,6 +1,16 @@
-# Status — 2026-12-03
+# Status — 2026-12-18
 
-## Repository cleanup and synchronization
+## Software license
+
+VesselEMPy code is licensed under the [GNU General Public License, version 3 only](../LICENSE)
+(`GPL-3.0-only`). The package metadata now points to the
+[PytorchConnectomics repository](https://github.com/PytorchConnectomics/VesselEMPy).
+The source archive and wheel both contain the complete license and the same
+SPDX identifier. The installed wheel passed the module import check and both
+CLI help commands outside the checkout. Scientific code, parameters and
+datasets are unchanged.
+
+## Repository cleanup and synchronization — 2026-12-03
 
 The user requested cleanup and synchronization of the existing VesselEMPy GitHub
 repository (local directory still named Vessel2Graph). At review, local `main` and
@@ -53,8 +63,8 @@ exhaustive independent readback.
 
 Future paper-analysis outputs belong under the configured shared `analysis` root.
 Resolve actual input/output locations from the local YAML and artifact records.
-Licensing/upstream attribution, citation metadata, redistributable examples and
-any repository ownership transfer remain separate publication work.
+Upstream attribution, citation metadata and redistributable examples remain
+separate publication work.
 
 ## Earlier evidence
 
